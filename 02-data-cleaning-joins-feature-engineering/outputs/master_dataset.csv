@@ -1,0 +1,151 @@
+Order_ID,Customer_ID,Product_ID,Order_Date,Quantity,Price,Region,Product_Name,Category,Unit_Price,Shipping_Region,Shipping_Status,Delivery_Days
+ORD10080,CUST040,P019,2025-01-01,3,8.37,North,,,,East Hub,Delivered,8.0
+ORD10024,CUST008,P010,2025-01-02,4,8.81,North,Mouse Pad,Accessories,9.99,South Hub,Delivered,2.0
+ORD10005,CUST015,P015,2025-01-04,5,26.25,West,Kitchen Scale,Home,28.99,,,
+ORD10101,CUST032,P008,2025-01-15,3,30.92,South,Desk Organizer,Office,32.99,North Hub,Delivered,7.0
+ORD10108,CUST015,P003,2025-01-16,6,11.15,West,USB-C Cable,Electronics,12.99,East Hub,Delivered,4.0
+ORD10068,CUST018,P006,2025-01-20,6,16.12,South,Travel Mug,Accessories,18.5,North Hub,Delivered,7.0
+ORD10064,CUST009,P002,2025-01-21,3,46.14,North,Bluetooth Speaker,Electronics,49.99,Central Hub,Pending,
+ORD10020,CUST015,P005,2025-01-25,5,23.71,East,Laptop Sleeve,Accessories,24.99,West Hub,Delivered,2.0
+ORD10059,CUST044,P009,2025-01-27,5,123.19,East,Mechanical Keyboard,Electronics,129.99,East Hub,In Transit,7.0
+ORD10107,CUST006,P016,2025-01-27,1,54.98,North,Backpack,Accessories,54.99,North Hub,In Transit,3.0
+ORD10038,CUST023,P014,2025-01-28,4,75.46,East,Coffee Maker,Home,79.99,West Hub,Delivered,2.0
+ORD10132,CUST001,P018,2025-01-28,2,15.37,North,Phone Case,Electronics,16.99,South Hub,Pending,
+ORD10046,CUST010,P007,2025-01-30,3,13.39,East,Notebook Set,Office,14.99,Central Hub,Pending,
+ORD10140,CUST038,P014,2025-01-31,3,77.09,East,Coffee Maker,Home,79.99,,,
+ORD10021,CUST010,P006,2025-02-02,6,17.29,South,Travel Mug,Accessories,18.5,West Hub,Delivered,8.0
+ORD10048,CUST004,P017,2025-02-05,1,35.7,East,Sunglasses,Accessories,34.99,North Hub,Delivered,5.0
+ORD10070,CUST002,P007,2025-02-05,4,13.73,North,Notebook Set,Office,14.99,South Hub,Delivered,4.0
+ORD10115,CUST023,P018,2025-02-05,4,16.69,North,Phone Case,Electronics,16.99,Central Hub,Delivered,7.0
+ORD10035,CUST015,P003,2025-02-06,1,13.27,West,USB-C Cable,Electronics,12.99,South Hub,Delivered,2.0
+ORD10041,CUST018,P015,2025-02-08,2,29.71,South,Kitchen Scale,Home,28.99,West Hub,Delivered,5.0
+ORD10095,CUST018,P011,2025-02-11,3,23.65,West,Water Bottle,Accessories,22.99,South Hub,Pending,
+ORD10149,CUST018,P017,2025-02-11,5,33.2,East,Sunglasses,Accessories,34.99,North Hub,Delivered,6.0
+ORD10123,CUST036,P001,2025-02-13,5,93.55,West,Wireless Headphones,Electronics,89.99,South Hub,Delivered,6.0
+ORD10137,CUST010,P005,2025-02-13,5,25.99,West,Laptop Sleeve,Accessories,24.99,East Hub,Pending,
+ORD10150,CUST028,P011,2025-02-16,5,20.69,West,Water Bottle,Accessories,22.99,West Hub,Delivered,7.0
+ORD10125,CUST042,P016,2025-02-17,4,55.46,North,Backpack,Accessories,54.99,,,
+ORD10037,CUST016,P016,2025-02-19,4,48.84,South,Backpack,Accessories,54.99,East Hub,Delivered,3.0
+ORD10057,CUST043,P004,2025-02-24,2,18.05,West,Phone Stand,Electronics,19.99,East Hub,Pending,
+ORD10039,CUST004,P013,2025-02-25,6,14.68,West,Resistance Bands,Fitness,15.99,West Hub,Delivered,7.0
+ORD10111,CUST050,P012,2025-02-28,2,38.84,West,Yoga Mat,Fitness,39.99,East Hub,Delivered,3.0
+ORD10114,CUST007,P010,2025-03-03,6,9.69,East,Mouse Pad,Accessories,9.99,Central Hub,In Transit,4.0
+ORD10089,CUST004,P018,2025-03-04,2,17.56,South,Phone Case,Electronics,16.99,North Hub,Delivered,3.0
+ORD10109,CUST013,P001,2025-03-06,5,79.23,South,Wireless Headphones,Electronics,89.99,South Hub,Pending,
+ORD10054,CUST005,P018,2025-03-09,2,16.16,North,Phone Case,Electronics,16.99,,,
+ORD10063,CUST035,P002,2025-03-17,3,48.32,South,Bluetooth Speaker,Electronics,49.99,North Hub,Delivered,5.0
+ORD10146,CUST028,P004,2025-03-18,5,17.89,North,Phone Stand,Electronics,19.99,Central Hub,In Transit,6.0
+ORD10142,CUST011,P008,2025-03-22,2,31.68,East,Desk Organizer,Office,32.99,Central Hub,Delivered,6.0
+ORD10013,CUST039,P006,2025-03-25,5,18.42,South,Travel Mug,Accessories,18.5,East Hub,Pending,
+ORD10066,CUST040,P005,2025-04-01,2,25.56,South,Laptop Sleeve,Accessories,24.99,West Hub,Delivered,7.0
+ORD10131,CUST007,P007,2025-04-02,3,13.42,North,Notebook Set,Office,14.99,South Hub,Delivered,3.0
+ORD10104,CUST006,P014,2025-04-04,2,81.86,East,Coffee Maker,Home,79.99,Central Hub,Pending,
+ORD10084,CUST006,P008,2025-04-12,6,30.09,West,Desk Organizer,Office,32.99,North Hub,Delivered,2.0
+ORD10121,CUST002,P016,2025-04-19,3,48.74,North,Backpack,Accessories,54.99,,,
+ORD10006,CUST045,P014,2025-04-21,3,72.44,North,Coffee Maker,Home,79.99,East Hub,Delivered,2.0
+ORD10003,CUST038,P014,2025-04-22,1,68.47,West,Coffee Maker,Home,79.99,West Hub,Delivered,6.0
+ORD10014,CUST025,P009,2025-04-23,6,128.38,North,Mechanical Keyboard,Electronics,129.99,,,
+ORD10069,CUST015,P007,2025-04-27,4,13.79,West,Notebook Set,Office,14.99,West Hub,Delivered,5.0
+ORD10128,CUST023,P015,2025-04-29,3,26.42,East,Kitchen Scale,Home,28.99,North Hub,In Transit,8.0
+ORD10051,CUST017,P007,2025-05-03,6,14.89,North,Notebook Set,Office,14.99,,,
+ORD10028,CUST008,P012,2025-05-04,3,35.91,East,Yoga Mat,Fitness,39.99,West Hub,Delivered,2.0
+ORD10124,CUST047,P014,2025-05-04,4,76.87,South,Coffee Maker,Home,79.99,,,
+ORD10001,CUST041,P004,2025-05-06,1,19.96,West,Phone Stand,Electronics,19.99,South Hub,Delivered,7.0
+ORD10072,CUST002,P004,2025-05-16,3,17.71,East,Phone Stand,Electronics,19.99,North Hub,In Transit,6.0
+ORD10012,CUST011,P012,2025-05-17,3,35.67,East,Yoga Mat,Fitness,39.99,West Hub,Delivered,8.0
+ORD10023,CUST044,P004,2025-05-17,6,20.53,North,Phone Stand,Electronics,19.99,,,
+ORD10094,CUST041,P008,2025-05-27,3,30.94,West,Desk Organizer,Office,32.99,South Hub,Delivered,7.0
+ORD10010,CUST046,P003,2025-05-29,1,12.76,East,USB-C Cable,Electronics,12.99,Central Hub,Delivered,4.0
+ORD10143,CUST027,P015,2025-05-30,6,28.08,East,Kitchen Scale,Home,28.99,East Hub,In Transit,7.0
+ORD10078,CUST043,P014,2025-06-01,3,74.43,West,Coffee Maker,Home,79.99,Central Hub,In Transit,4.0
+ORD10147,CUST010,P003,2025-06-07,1,11.47,North,USB-C Cable,Electronics,12.99,West Hub,Delivered,8.0
+ORD10031,CUST014,P018,2025-06-09,6,16.79,South,Phone Case,Electronics,16.99,,,
+ORD10112,CUST020,P004,2025-06-09,5,17.09,South,Phone Stand,Electronics,19.99,South Hub,Delivered,7.0
+ORD10073,CUST007,P020,2025-06-10,4,33.08,South,,,,South Hub,Pending,
+ORD10015,CUST050,P002,2025-06-11,2,50.71,South,Bluetooth Speaker,Electronics,49.99,South Hub,In Transit,6.0
+ORD10105,CUST017,P013,2025-06-17,3,14.27,North,Resistance Bands,Fitness,15.99,East Hub,Delivered,6.0
+ORD10076,CUST024,P014,2025-06-19,1,83.17,North,Coffee Maker,Home,79.99,North Hub,Delivered,8.0
+ORD10060,CUST041,P014,2025-06-20,3,68.7,West,Coffee Maker,Home,79.99,East Hub,Pending,
+ORD10058,CUST018,P010,2025-06-25,5,8.91,West,Mouse Pad,Accessories,9.99,East Hub,Delivered,7.0
+ORD10007,CUST007,P003,2025-06-26,4,11.29,North,USB-C Cable,Electronics,12.99,South Hub,Delivered,7.0
+ORD10099,CUST049,P019,2025-06-30,4,8.5,North,,,,South Hub,Pending,
+ORD10009,CUST036,P010,2025-07-05,6,9.73,West,Mouse Pad,Accessories,9.99,North Hub,Delivered,4.0
+ORD10116,CUST001,P014,2025-07-05,4,69.68,South,Coffee Maker,Home,79.99,West Hub,Delivered,8.0
+ORD10026,CUST041,P017,2025-07-11,5,31.13,West,Sunglasses,Accessories,34.99,,,
+ORD10008,CUST003,P015,2025-07-13,5,25.37,East,Kitchen Scale,Home,28.99,Central Hub,Delivered,6.0
+ORD10120,CUST049,P015,2025-07-14,5,28.18,North,Kitchen Scale,Home,28.99,,,
+ORD10044,CUST026,P002,2025-07-19,2,46.28,North,Bluetooth Speaker,Electronics,49.99,South Hub,Delivered,8.0
+ORD10019,CUST048,P019,2025-07-24,4,9.26,North,,,,West Hub,In Transit,6.0
+ORD10067,CUST002,P006,2025-07-30,6,19.15,West,Travel Mug,Accessories,18.5,Central Hub,Delivered,4.0
+ORD10050,CUST038,P020,2025-08-03,1,35.05,North,,,,West Hub,Delivered,3.0
+ORD10106,CUST049,P013,2025-08-04,3,16.0,North,Resistance Bands,Fitness,15.99,North Hub,In Transit,4.0
+ORD10040,CUST013,P007,2025-08-05,5,14.09,West,Notebook Set,Office,14.99,West Hub,Delivered,4.0
+ORD10055,CUST005,P008,2025-08-13,3,29.92,North,Desk Organizer,Office,32.99,East Hub,Pending,
+ORD10134,CUST001,P019,2025-08-14,3,8.49,North,,,,South Hub,Delivered,8.0
+ORD10139,CUST050,P017,2025-08-15,4,32.89,North,Sunglasses,Accessories,34.99,,,
+ORD10119,CUST021,P008,2025-08-19,1,29.88,West,Desk Organizer,Office,32.99,North Hub,Delivered,4.0
+ORD10032,CUST043,P012,2025-08-20,4,41.19,East,Yoga Mat,Fitness,39.99,North Hub,In Transit,4.0
+ORD10144,CUST015,P010,2025-08-21,6,9.06,East,Mouse Pad,Accessories,9.99,West Hub,Delivered,2.0
+ORD10052,CUST026,P005,2025-08-23,6,24.47,North,Laptop Sleeve,Accessories,24.99,East Hub,Delivered,7.0
+ORD10097,CUST005,P014,2025-08-27,4,73.28,South,Coffee Maker,Home,79.99,North Hub,Pending,
+ORD10110,CUST043,P004,2025-08-27,5,20.78,North,Phone Stand,Electronics,19.99,South Hub,Delivered,2.0
+ORD10102,CUST022,P013,2025-08-28,6,14.12,West,Resistance Bands,Fitness,15.99,East Hub,Delivered,4.0
+ORD10092,CUST036,P015,2025-09-01,2,28.95,South,Kitchen Scale,Home,28.99,East Hub,Delivered,4.0
+ORD10047,CUST048,P011,2025-09-02,1,19.77,West,Water Bottle,Accessories,22.99,East Hub,Delivered,5.0
+ORD10135,CUST012,P002,2025-09-02,3,51.9,East,Bluetooth Speaker,Electronics,49.99,South Hub,Pending,
+ORD10043,CUST006,P008,2025-09-04,2,30.72,West,Desk Organizer,Office,32.99,North Hub,Delivered,2.0
+ORD10027,CUST035,P017,2025-09-08,1,33.93,East,Sunglasses,Accessories,34.99,West Hub,Delivered,2.0
+ORD10133,CUST045,P005,2025-09-09,6,25.58,East,Laptop Sleeve,Accessories,24.99,North Hub,Pending,
+ORD10091,CUST049,P015,2025-09-16,5,29.37,South,Kitchen Scale,Home,28.99,West Hub,In Transit,10.0
+ORD10077,CUST043,P004,2025-09-17,6,20.59,North,Phone Stand,Electronics,19.99,South Hub,Delivered,3.0
+ORD10082,CUST030,P015,2025-09-19,4,28.56,South,Kitchen Scale,Home,28.99,,,
+ORD10083,CUST048,P006,2025-09-21,6,16.04,North,Travel Mug,Accessories,18.5,North Hub,Delivered,6.0
+ORD10075,CUST017,P002,2025-09-24,6,46.85,West,Bluetooth Speaker,Electronics,49.99,North Hub,In Transit,5.0
+ORD10093,CUST017,P008,2025-09-24,6,29.87,South,Desk Organizer,Office,32.99,West Hub,Pending,
+ORD10117,CUST046,P005,2025-09-25,4,22.12,North,Laptop Sleeve,Accessories,24.99,South Hub,Delivered,4.0
+ORD10030,CUST009,P016,2025-09-28,5,48.56,South,Backpack,Accessories,54.99,Central Hub,Delivered,3.0
+ORD10029,CUST006,P016,2025-09-30,1,57.5,West,Backpack,Accessories,54.99,North Hub,Pending,
+ORD10071,CUST023,P017,2025-10-02,4,34.5,North,Sunglasses,Accessories,34.99,,,
+ORD10129,CUST047,P007,2025-10-02,3,13.1,West,Notebook Set,Office,14.99,Central Hub,Pending,
+ORD10042,CUST036,P004,2025-10-04,1,19.6,East,Phone Stand,Electronics,19.99,South Hub,Delivered,5.0
+ORD10002,CUST009,P004,2025-10-07,6,19.95,East,Phone Stand,Electronics,19.99,Central Hub,Pending,
+ORD10100,CUST049,P013,2025-10-07,4,15.31,West,Resistance Bands,Fitness,15.99,Central Hub,Pending,
+ORD10127,CUST031,P018,2025-10-09,5,15.61,North,Phone Case,Electronics,16.99,North Hub,Pending,
+ORD10061,CUST041,P009,2025-10-10,2,129.76,South,Mechanical Keyboard,Electronics,129.99,West Hub,Delivered,4.0
+ORD10022,CUST025,P020,2025-10-11,4,34.4,East,,,,South Hub,Delivered,7.0
+ORD10056,CUST040,P017,2025-10-11,1,34.42,North,Sunglasses,Accessories,34.99,South Hub,Delivered,2.0
+ORD10045,CUST030,P010,2025-10-12,4,9.88,South,Mouse Pad,Accessories,9.99,East Hub,In Transit,3.0
+ORD10065,CUST014,P008,2025-10-14,6,28.72,South,Desk Organizer,Office,32.99,,,
+ORD10090,CUST009,P015,2025-10-14,6,27.72,North,Kitchen Scale,Home,28.99,Central Hub,Delivered,6.0
+ORD10018,CUST010,P009,2025-10-15,2,116.9,North,Mechanical Keyboard,Electronics,129.99,,,
+ORD10053,CUST049,P003,2025-10-16,1,12.23,East,USB-C Cable,Electronics,12.99,East Hub,In Transit,9.0
+ORD10016,CUST018,P003,2025-10-18,2,13.41,North,USB-C Cable,Electronics,12.99,North Hub,Delivered,8.0
+ORD10049,CUST044,P008,2025-10-19,4,28.83,West,Desk Organizer,Office,32.99,West Hub,Pending,
+ORD10036,CUST018,P016,2025-10-20,2,52.67,South,Backpack,Accessories,54.99,South Hub,Pending,
+ORD10074,CUST039,P017,2025-10-23,1,32.44,West,Sunglasses,Accessories,34.99,South Hub,Delivered,4.0
+ORD10098,CUST004,P007,2025-10-27,4,13.91,East,Notebook Set,Office,14.99,East Hub,In Transit,6.0
+ORD10033,CUST016,P008,2025-10-29,1,30.27,West,Desk Organizer,Office,32.99,Central Hub,Delivered,7.0
+ORD10130,CUST013,P007,2025-10-29,6,14.19,North,Notebook Set,Office,14.99,South Hub,In Transit,6.0
+ORD10103,CUST040,P018,2025-10-31,1,17.52,East,Phone Case,Electronics,16.99,East Hub,Delivered,2.0
+ORD10118,CUST040,P018,2025-10-31,4,16.02,North,Phone Case,Electronics,16.99,South Hub,Pending,
+ORD10081,CUST019,P007,2025-11-07,4,15.1,North,Notebook Set,Office,14.99,West Hub,In Transit,5.0
+ORD10085,CUST002,P002,2025-11-09,2,52.33,East,Bluetooth Speaker,Electronics,49.99,South Hub,Pending,
+ORD10138,CUST008,P018,2025-11-13,4,16.5,West,Phone Case,Electronics,16.99,South Hub,Pending,
+ORD10025,CUST033,P006,2025-11-17,5,19.1,North,Travel Mug,Accessories,18.5,South Hub,Delivered,6.0
+ORD10145,CUST044,P008,2025-11-17,3,33.24,West,Desk Organizer,Office,32.99,East Hub,Pending,
+ORD10113,CUST026,P007,2025-11-18,1,14.52,West,Notebook Set,Office,14.99,West Hub,Delivered,6.0
+ORD10136,CUST005,P013,2025-11-19,4,13.83,East,Resistance Bands,Fitness,15.99,,,
+ORD10034,CUST038,P008,2025-11-20,1,28.51,East,Desk Organizer,Office,32.99,East Hub,Delivered,8.0
+ORD10011,CUST015,P004,2025-11-22,4,18.1,North,Phone Stand,Electronics,19.99,,,
+ORD10017,CUST014,P016,2025-11-26,4,56.47,South,Backpack,Accessories,54.99,East Hub,Delivered,7.0
+ORD10004,CUST033,P020,2025-11-29,1,34.63,South,,,,,,
+ORD10141,CUST049,P007,2025-12-05,6,13.37,East,Notebook Set,Office,14.99,South Hub,Delivered,6.0
+ORD10126,CUST015,P013,2025-12-06,6,14.37,North,Resistance Bands,Fitness,15.99,West Hub,Delivered,5.0
+ORD10079,CUST013,P014,2025-12-13,6,83.04,West,Coffee Maker,Home,79.99,East Hub,Delivered,6.0
+ORD10087,CUST032,P013,2025-12-19,2,14.06,East,Resistance Bands,Fitness,15.99,,,
+ORD10062,CUST036,P001,2025-12-20,1,77.85,West,Wireless Headphones,Electronics,89.99,Central Hub,Delivered,4.0
+ORD10086,CUST030,P014,2025-12-23,6,77.2,South,Coffee Maker,Home,79.99,,,
+ORD10088,CUST049,P004,2025-12-23,4,17.87,South,Phone Stand,Electronics,19.99,South Hub,Delivered,5.0
+ORD10148,CUST029,P004,2025-12-25,4,19.74,South,Phone Stand,Electronics,19.99,West Hub,Delivered,2.0
+ORD10122,CUST017,P011,2025-12-26,3,23.59,North,Water Bottle,Accessories,22.99,,,
+ORD10096,CUST010,P008,2025-12-28,4,32.62,West,Desk Organizer,Office,32.99,Central Hub,Pending,

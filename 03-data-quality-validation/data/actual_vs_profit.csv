@@ -1,0 +1,758 @@
+row_id,state,date,product,profit,target_profit
+1,California,21/12/2020,power rack,1062,1322
+2,California,20/04/2020,power rack,756,1396
+3,Iowa,06/10/2023,rowing machine,1098,841
+4,Florida,16/01/2021,power rack,556,1108
+5,Kansas,17/05/2019,elliptical,1068,781
+6,New York,05/12/2021,airbike,1149,788
+7,Wisconsin,10/01/2020,rowing machine,1429,1189
+8,Colorado,19/03/2021,exercise bike,1065,1303
+9,Illinois,15/10/2019,squat rack,1430,1167
+10,Arkansas,25/09/2020,exercise bike,1469,1192
+11,Texas,15/07/2020,elliptical,959,1412
+12,Florida,27/02/2019,stepper,829,1121
+13,Texas,28/06/2023,treadmill,539,886
+14,California,23/12/2019,squat rack,724,1148
+15,Florida,29/09/2019,power rack,1098,712
+16,Oklahoma,02/09/2021,rowing machine,1285,809
+17,Alabama,17/09/2022,airbike,829,1271
+18,Kentucky,15/10/2020,stepper,1095,1149
+19,West Virginia,03/08/2019,elliptical,1433,825
+20,Illinois,11/01/2024,stepper,1012,1140
+21,California,23/09/2019,power rack,1015,1409
+22,Virginia,09/08/2022,exercise bike,1366,946
+23,Texas,01/04/2021,treadmill,1411,675
+24,Oregon,24/04/2023,treadmill,973,1171
+25,Washington,28/03/2019,treadmill,1493,741
+26,New York,20/01/2022,airbike,913,739
+27,California,01/04/2022,rowing machine,1357,1328
+28,Massachusetts,19/03/2022,airbike,1347,523
+29,West Virginia,20/01/2024,rowing machine,1435,790
+30,Nevada,04/06/2023,power rack,805,605
+31,California,02/01/2024,treadmill,545,1070
+32,Nevada,19/10/2021,squat rack,568,1149
+33,Iowa,17/07/2022,airbike,1325,1322
+34,Hawaii,22/12/2023,airbike,1072,676
+35,Texas,03/02/2023,power rack,1208,1023
+36,Kansas,20/10/2023,elliptical,1297,1011
+37,Texas,28/06/2022,airbike,1046,1369
+38,Nevada,27/12/2019,squat rack,1032,1098
+39,Georgia,16/01/2021,exercise bike,772,695
+40,Pennsylvania,15/05/2023,stepper,658,587
+41,Pennsylvania,09/04/2021,treadmill,,1427
+42,Texas,05/01/2021,rowing machine,1103,1327
+43,Arizona,13/08/2019,squat rack,1348,1032
+44,Alabama,21/10/2022,treadmill,737,593
+45,New Jersey,31/07/2023,airbike,1055,1444
+46,Hawaii,11/01/2023,elliptical,1061,775
+47,Minnesota,23/07/2023,exercise bike,921,1384
+48,Texas,12/10/2023,treadmill,784,1142
+49,New York,19/08/2023,airbike,588,610
+50,Connecticut,18/12/2019,rowing machine,506,1293
+51,Louisiana,15/10/2022,stepper,860,805
+52,North Carolina,04/10/2023,power rack,1087,1053
+53,North Carolina,04/10/2023,power rack,,
+54,Mississippi,30/10/2020,power rack,812,871
+55,Virginia,02/06/2023,treadmill,678,1378
+56,California,23/03/2019,airbike,1347,701
+57,North Carolina,13/08/2023,airbike,1244,947
+58,Nebraska,05/02/2019,squat rack,1456,1102
+59,Texas,08/10/2020,squat rack,1207,985
+60,Florida,29/04/2023,power rack,603,553
+61,Texas,20/03/2021,exercise bike,1061,1341
+62,Virginia,06/05/2022,stepper,1298,1490
+63,California,02/01/2024,elliptical,1171,1417
+64,North Carolina,18/04/2021,airbike,1331,569
+65,Indiana,23/11/2021,rowing machine,916,1067
+66,Indiana,28/06/2023,airbike,728,576
+67,California,02/11/2022,rowing machine,1092,1214
+68,Minnesota,07/10/2023,airbike,936,616
+69,Florida,12/02/2022,airbike,950,516
+70,Illinois,04/10/2020,stepper,935,1061
+71,South Carolina,11/10/2022,stepper,782,520
+72,Texas,10/05/2023,power rack,559,1363
+73,Indiana,04/04/2024,stepper,773,687
+74,South Carolina,20/07/2023,treadmill,1018,544
+75,North Carolina,10/10/2023,rowing machine,1116,1441
+76,New York,13/03/2024,power rack,624,857
+77,New Mexico,08/08/2019,rowing machine,979,856
+78,Texas,24/12/2019,treadmill,664,612
+79,Florida,23/01/2020,squat rack,1331,1206
+80,Kentucky,28/01/2019,rowing machine,887,1303
+81,Virginia,12/09/2020,squat rack,903,670
+82,Oklahoma,22/05/2019,exercise bike,697,1467
+83,Arizona,01/12/2021,treadmill,1491,554
+84,California,21/10/2022,elliptical,969,975
+85,New York,22/04/2024,rowing machine,912,597
+86,Alabama,28/04/2019,elliptical,786,767
+87,North Carolina,09/09/2021,treadmill,1065,1329
+88,Montana,25/09/2019,exercise bike,1352,1444
+89,Nevada,23/01/2020,treadmill,1394,1350
+90,Texas,10/07/2023,treadmill,819,1482
+91,California,28/07/2021,rowing machine,1281,1145
+92,New York,17/01/2021,squat rack,619,1157
+93,Delaware,18/08/2020,squat rack,827,1238
+94,Kansas,16/03/2023,exercise bike,645,986
+95,Pennsylvania,07/09/2021,power rack,1371,1011
+96,North Carolina,12/04/2019,elliptical,613,1209
+97,New Jersey,30/05/2022,airbike,1349,1281
+98,Pennsylvania,03/10/2019,stepper,655,644
+99,Texas,17/05/2024,treadmill,1295,537
+100,New York,19/03/2020,stepper,1165,1337
+101,California,23/06/2021,rowing machine,1451,1365
+102,Pennsylvania,05/11/2019,squat rack,1011,648
+103,Virginia,15/05/2021,stepper,1367,1067
+104,Georgia,17/01/2019,rowing machine,742,675
+105,Georgia,04/09/2019,exercise bike,1143,820
+106,Florida,25/01/2020,airbike,1460,935
+107,Virginia,31/01/2021,elliptical,1432,1301
+108,Colorado,09/06/2022,power rack,1448,1499
+109,Kentucky,26/05/2020,stepper,586,668
+110,Kansas,30/11/2019,exercise bike,1085,1156
+111,California,15/05/2022,rowing machine,834,1262
+112,Georgia,31/03/2019,elliptical,1148,1249
+113,Iowa,07/11/2020,elliptical,622,1128
+114,Utah,09/02/2021,squat rack,1352,1481
+115,Alabama,09/03/2021,elliptical,684,1492
+116,Texas,11/08/2020,treadmill,807,1352
+117,West Virginia,01/04/2024,power rack,812,1498
+118,New Jersey,18/04/2024,squat rack,1153,1264
+119,California,26/03/2023,stepper,,
+120,Illinois,15/05/2024,treadmill,752,1314
+121,Texas,19/02/2020,treadmill,683,876
+122,California,08/06/2022,airbike,527,818
+123,New York,15/08/2023,power rack,652,1121
+124,District of Columbia,07/09/2020,airbike,1346,1172
+125,Oklahoma,07/06/2019,power rack,1433,1356
+126,Illinois,31/10/2019,exercise bike,604,511
+127,Texas,19/06/2021,rowing machine,1047,532
+128,Alabama,17/09/2022,stepper,1312,689
+129,Kansas,13/05/2021,exercise bike,1365,1260
+130,Arizona,08/12/2021,exercise bike,830,811
+131,North Dakota,20/08/2020,power rack,1446,865
+132,Minnesota,10/01/2021,power rack,623,1165
+133,Wisconsin,07/03/2022,squat rack,1245,1058
+134,California,27/02/2023,stepper,1476,1336
+135,New York,31/08/2023,rowing machine,895,1145
+136,Kentucky,20/12/2022,stepper,693,900
+137,Virginia,05/08/2023,stepper,1484,1047
+138,Kansas,11/06/2019,treadmill,1468,846
+139,Wisconsin,09/09/2023,treadmill,708,819
+140,South Dakota,24/11/2023,exercise bike,669,768
+141,Connecticut,07/06/2019,elliptical,1439,1087
+142,New Jersey,04/10/2020,exercise bike,689,568
+143,Louisiana,29/09/2019,elliptical,861,939
+144,Florida,10/07/2020,treadmill,1112,1245
+145,Arkansas,28/04/2021,airbike,678,571
+146,Florida,06/02/2024,elliptical,897,883
+147,Missouri,04/06/2022,treadmill,1241,938
+148,California,15/08/2020,elliptical,1164,618
+149,Georgia,14/01/2020,squat rack,564,595
+150,California,09/09/2023,exercise bike,1076,1169
+151,Kansas,18/02/2023,airbike,950,1049
+152,Virginia,30/11/2021,power rack,968,508
+153,Illinois,21/07/2023,treadmill,654,944
+154,Indiana,30/11/2022,power rack,1354,1233
+155,Washington,03/06/2022,squat rack,507,1417
+156,Washington,06/02/2022,elliptical,842,761
+157,California,01/03/2021,treadmill,649,704
+158,Pennsylvania,16/02/2021,power rack,1132,967
+159,Oklahoma,07/01/2019,treadmill,782,963
+160,Kentucky,16/07/2023,treadmill,804,1383
+161,Kansas,13/02/2022,rowing machine,1019,907
+162,Texas,11/11/2022,exercise bike,691,638
+163,Arizona,01/12/2021,treadmill,1491,554
+164,Florida,25/08/2021,airbike,739,1145
+165,Arizona,13/05/2021,squat rack,1173,606
+166,Oklahoma,09/01/2023,treadmill,1440,1371
+167,California,11/01/2022,squat rack,790,617
+168,Illinois,13/10/2022,rowing machine,711,857
+169,Ohio,10/07/2023,airbike,553,1102
+170,Alabama,02/10/2023,exercise bike,1236,623
+171,New York,22/02/2021,stepper,829,809
+172,Nebraska,30/04/2020,stepper,822,767
+173,Indiana,26/01/2020,power rack,1308,1281
+174,California,03/04/2021,elliptical,870,543
+175,South Dakota,12/11/2020,rowing machine,1285,1037
+176,Indiana,27/02/2019,squat rack,532,960
+177,Massachusetts,15/07/2020,stepper,1201,1002
+178,Texas,14/06/2022,airbike,1042,1037
+179,Arizona,09/10/2021,exercise bike,529,562
+180,Louisiana,18/11/2021,treadmill,1181,535
+181,Ohio,19/04/2024,squat rack,675,932
+182,Maryland,05/01/2022,squat rack,1313,626
+183,Arizona,08/02/2024,stepper,788,934
+184,Pennsylvania,03/04/2019,exercise bike,664,870
+185,New York,13/08/2019,treadmill,589,1276
+186,District of Columbia,21/04/2023,treadmill,1076,1347
+187,Virginia,01/09/2023,exercise bike,1455,562
+188,District of Columbia,16/07/2021,treadmill,1444,1433
+189,Oklahoma,06/10/2021,rowing machine,953,1441
+190,Ohio,31/05/2020,airbike,701,971
+191,Illinois,04/02/2022,exercise bike,1174,1500
+192,Massachusetts,02/05/2024,rowing machine,639,553
+193,Massachusetts,19/12/2023,elliptical,844,784
+194,Florida,27/07/2020,exercise bike,1201,717
+195,Alabama,13/07/2019,rowing machine,978,567
+196,Indiana,18/05/2020,exercise bike,823,605
+197,California,17/08/2020,power rack,1322,1099
+198,Virginia,17/08/2022,power rack,836,677
+199,Pennsylvania,26/01/2019,power rack,1326,513
+200,Texas,26/07/2020,rowing machine,667,1264
+201,California,02/04/2019,airbike,1156,736
+202,Arizona,14/04/2024,stepper,813,625
+203,New Jersey,25/02/2024,squat rack,818,1217
+204,Ohio,26/04/2023,exercise bike,909,944
+205,South Dakota,17/09/2020,rowing machine,1009,1166
+206,Indiana,17/02/2023,airbike,698,1470
+207,North Carolina,12/02/2020,power rack,831,544
+208,California,05/01/2022,power rack,1215,1402
+209,Texas,25/03/2021,stepper,1280,703
+210,Texas,23/06/2021,power rack,1431,1245
+211,Florida,06/11/2022,rowing machine,1100,1062
+212,Virginia,21/10/2020,power rack,604,915
+213,New Jersey,23/08/2021,stepper,950,1478
+214,Texas,15/04/2022,power rack,1254,1262
+215,New York,19/06/2020,rowing machine,1143,1090
+216,Texas,11/03/2022,stepper,691,1145
+217,Alabama,06/03/2024,elliptical,539,1466
+218,Tennessee,28/03/2023,exercise bike,1377,1441
+219,Georgia,19/05/2019,treadmill,1251,1195
+220,Washington,07/05/2021,rowing machine,551,873
+221,Florida,15/10/2020,squat rack,1111,1359
+222,Kentucky,18/05/2021,treadmill,1479,1212
+223,Arizona,30/11/2019,treadmill,653,716
+224,California,29/12/2023,squat rack,517,827
+225,Michigan,04/11/2022,treadmill,1217,1464
+226,Virginia,05/07/2022,airbike,1254,1463
+227,Tennessee,18/02/2019,treadmill,619,699
+228,Kansas,25/11/2023,power rack,1442,1010
+229,Texas,03/08/2023,elliptical,1020,500
+230,Washington,09/07/2019,treadmill,686,789
+231,North Carolina,26/01/2021,power rack,1360,776
+232,Washington,30/05/2024,stepper,1275,707
+233,Wisconsin,17/08/2019,airbike,1035,635
+234,Colorado,06/06/2019,elliptical,1361,788
+235,North Carolina,31/03/2023,elliptical,525,786
+236,Ohio,17/02/2021,rowing machine,1023,1022
+237,California,22/08/2023,elliptical,1017,1294
+238,New York,01/09/2019,stepper,525,637
+239,Oklahoma,22/12/2021,rowing machine,1095,752
+240,California,14/08/2021,elliptical,785,946
+241,Arizona,08/10/2021,exercise bike,1303,1478
+242,Pennsylvania,14/11/2023,elliptical,966,1396
+243,Indiana,27/06/2022,elliptical,1198,1360
+244,Louisiana,19/02/2023,elliptical,1070,1287
+245,Colorado,24/06/2020,squat rack,1131,1480
+246,California,20/07/2021,airbike,1269,1372
+247,Ohio,23/09/2021,rowing machine,1151,655
+248,Illinois,23/02/2020,power rack,984,1486
+249,District of Columbia,30/05/2020,stepper,816,1048
+250,District of Columbia,07/02/2023,stepper,1355,885
+251,New York,26/04/2022,rowing machine,824,1446
+252,Arizona,11/06/2022,squat rack,1357,1283
+253,Kentucky,07/11/2023,stepper,1120,931
+254,South Carolina,16/04/2020,exercise bike,1202,709
+255,Kansas,08/03/2022,stepper,1228,560
+256,Oregon,14/03/2024,treadmill,1192,1491
+257,California,28/08/2020,treadmill,1207,1415
+258,Oklahoma,10/12/2023,stepper,886,530
+259,Connecticut,23/10/2020,elliptical,1370,1027
+260,Washington,18/06/2019,exercise bike,557,1252
+261,Virginia,11/08/2019,airbike,640,690
+262,Ohio,16/03/2019,rowing machine,833,1283
+263,New York,15/02/2024,power rack,1133,1341
+264,North Carolina,03/07/2022,power rack,1489,1040
+265,Florida,16/03/2021,treadmill,905,667
+266,Virginia,23/01/2023,squat rack,929,1184
+267,Nebraska,03/01/2020,stepper,1058,835
+268,Missouri,08/05/2022,power rack,554,1432
+269,Georgia,04/02/2022,elliptical,747,1389
+270,Indiana,21/04/2019,exercise bike,1019,1046
+271,Oregon,19/10/2020,elliptical,1300,1484
+272,Idaho,22/03/2023,squat rack,783,1361
+273,California,28/05/2023,power rack,508,838
+274,New York,15/10/2020,treadmill,613,693
+275,Kansas,19/01/2021,squat rack,619,1336
+276,Texas,18/12/2020,exercise bike,1013,906
+277,Pennsylvania,25/10/2021,squat rack,674,1471
+278,Missouri,11/05/2020,elliptical,850,759
+279,Florida,20/05/2021,elliptical,1168,867
+280,Ohio,12/11/2020,exercise bike,1189,666
+281,North Carolina,30/12/2019,exercise bike,655,1256
+282,District of Columbia,26/03/2021,squat rack,913,1058
+283,Mississippi,04/05/2022,squat rack,1232,696
+284,Florida,01/11/2022,stepper,722,747
+285,Texas,12/03/2020,stepper,1046,1451
+286,California,07/12/2021,stepper,708,963
+287,Florida,15/04/2019,power rack,710,943
+288,Illinois,09/04/2021,airbike,825,986
+289,Louisiana,18/10/2019,airbike,1317,1449
+290,Montana,25/08/2022,airbike,1006,517
+291,California,03/09/2022,stepper,1210,1092
+292,Georgia,23/09/2021,rowing machine,1171,986
+293,Virginia,26/07/2020,elliptical,638,830
+294,Texas,18/12/2020,elliptical,1025,1424
+295,Texas,21/03/2023,elliptical,721,1001
+296,Texas,28/10/2021,treadmill,1470,762
+297,Virginia,14/04/2020,power rack,503,566
+298,North Carolina,09/12/2019,stepper,1114,1211
+299,Arizona,01/12/2021,treadmill,1491,554
+300,Virginia,13/05/2023,squat rack,670,1400
+301,Arizona,27/06/2020,stepper,1107,844
+302,Washington,31/05/2023,exercise bike,946,552
+303,California,09/11/2021,stepper,1109,1025
+304,Texas,03/11/2022,exercise bike,1259,638
+305,Texas,09/02/2021,power rack,1035,841
+306,Maryland,12/06/2020,stepper,939,1356
+307,New York,22/07/2019,elliptical,579,614
+308,California,14/12/2019,treadmill,589,880
+309,Indiana,19/05/2024,power rack,1443,1251
+310,Arizona,21/04/2020,power rack,573,900
+311,Texas,14/04/2021,treadmill,635,628
+312,Illinois,28/06/2021,elliptical,1400,917
+313,District of Columbia,04/12/2021,airbike,1224,872
+314,Texas,16/02/2020,rowing machine,1465,1063
+315,New York,27/10/2020,exercise bike,912,1301
+316,District of Columbia,31/03/2023,treadmill,610,808
+317,North Carolina,19/09/2019,rowing machine,1308,1122
+318,Pennsylvania,06/12/2021,exercise bike,1154,735
+319,Nevada,23/07/2023,power rack,956,789
+320,California,06/05/2019,power rack,1218,932
+321,Texas,15/05/2021,treadmill,1039,1302
+322,Arkansas,09/08/2019,exercise bike,1254,1458
+323,Louisiana,29/05/2019,treadmill,1227,1474
+324,South Carolina,10/06/2019,airbike,1422,1139
+325,South Carolina,10/06/2019,rowing machine,589,1017
+326,New York,08/10/2023,squat rack,1104,939
+327,Texas,02/12/2021,squat rack,586,1192
+328,Michigan,15/03/2020,airbike,990,889
+329,Connecticut,31/10/2019,rowing machine,785,1356
+330,Arizona,09/06/2019,airbike,1288,1174
+331,Alabama,15/10/2019,treadmill,758,1443
+332,California,04/12/2019,squat rack,958,871
+333,New York,01/12/2021,exercise bike,1260,900
+334,Missouri,01/08/2022,elliptical,1145,869
+335,Florida,09/05/2019,squat rack,1201,1169
+336,South Dakota,17/02/2021,power rack,524,868
+337,Colorado,05/06/2021,stepper,1250,861
+338,Florida,03/05/2019,airbike,901,545
+339,Texas,30/07/2021,rowing machine,546,991
+340,Alabama,15/10/2019,exercise bike,1349,676
+341,Minnesota,29/06/2023,squat rack,979,808
+342,Washington,09/09/2023,stepper,949,524
+343,Ohio,30/04/2023,airbike,1387,720
+344,Pennsylvania,29/08/2023,exercise bike,960,1056
+345,Ohio,29/06/2021,stepper,1360,1219
+346,Colorado,13/09/2023,squat rack,789,630
+347,Delaware,29/06/2021,power rack,1419,1306
+348,Illinois,13/10/2019,elliptical,777,1434
+349,Arizona,09/12/2021,power rack,1253,561
+350,Missouri,15/10/2019,squat rack,1430,1167
+351,Missouri,22/08/2019,squat rack,1333,890
+352,Virginia,03/09/2021,exercise bike,1255,1233
+353,Georgia,14/02/2021,rowing machine,664,767
+354,Texas,26/03/2022,squat rack,1283,1188
+355,Texas,26/03/2021,squat rack,1283,1188
+356,Florida,19/01/2019,rowing machine,1169,944
+357,West Virginia,01/04/2024,elliptical,1398,954
+358,Tennessee,30/07/2021,rowing machine,1488,754
+359,Hawaii,27/09/2023,power rack,963,1342
+360,Ohio,18/03/2022,power rack,547,1491
+361,New York,05/05/2022,power rack,1230,1207
+362,Minnesota,07/10/2020,airbike,1235,1068
+363,Missouri,08/06/2022,exercise bike,1024,701
+364,California,13/03/2023,stepper,798,1331
+365,Massachusetts,06/03/2020,stepper,894,1351
+366,California,10/04/2020,elliptical,925,974
+367,Pennsylvania,06/11/2021,power rack,697,1089
+368,District of Columbia,12/09/2021,rowing machine,,1216
+369,Oklahoma,21/03/2024,stepper,1132,1386
+370,Tennessee,12/10/2021,stepper,520,999
+371,District of Columbia,27/03/2024,elliptical,795,1076
+372,Michigan,24/12/2021,treadmill,826,801
+373,Pennsylvania,16/10/2021,squat rack,779,859
+374,Arizona,06/05/2022,squat rack,1488,611
+375,Colorado,24/07/2021,squat rack,958,952
+376,Ohio,13/05/2022,exercise bike,1309,866
+377,Pennsylvania,02/05/2020,stepper,,1243
+378,Illinois,21/12/2021,rowing machine,996,1189
+379,North Carolina,24/03/2019,exercise bike,1197,1121
+380,Kansas,25/09/2020,treadmill,1378,1090
+381,Florida,07/10/2021,squat rack,1240,1137
+382,Florida,19/10/2023,stepper,1208,770
+383,Idaho,27/01/2022,power rack,961,1483
+384,Texas,02/02/2023,squat rack,977,824
+385,North Carolina,05/08/2019,rowing machine,660,1002
+386,Ohio,03/11/2022,treadmill,1148,1471
+387,Illinois,10/08/2019,exercise bike,1184,957
+388,Ohio,05/08/2022,exercise bike,857,647
+389,Washington,19/03/2024,elliptical,904,1224
+390,District of Columbia,27/11/2021,stepper,1298,586
+391,Nebraska,25/01/2023,elliptical,1133,919
+392,California,14/10/2020,airbike,1416,776
+393,Massachusetts,26/07/2020,airbike,1340,950
+394,Kentucky,05/08/2021,airbike,,884
+395,Washington,24/12/2021,elliptical,1318,972
+396,Ohio,03/03/2024,power rack,1332,1163
+397,Ohio,17/02/2020,airbike,1288,1200
+398,Arizona,14/12/2021,power rack,907,773
+399,New York,25/04/2019,power rack,779,697
+400,Kansas,24/03/2023,airbike,1409,1351
+401,North Dakota,11/05/2019,airbike,1472,1191
+402,Ohio,09/11/2022,treadmill,549,782
+403,Oklahoma,12/11/2022,squat rack,1039,1061
+404,California,25/12/2020,exercise bike,963,517
+405,Florida,20/03/2023,power rack,613,1452
+406,Michigan,31/03/2020,stepper,891,1002
+407,Missouri,24/02/2024,squat rack,592,933
+408,Missouri,24/08/2020,elliptical,903,638
+409,Pennsylvania,31/10/2019,treadmill,1276,1108
+410,Maryland,25/09/2022,treadmill,1331,1407
+411,Hawaii,26/10/2023,power rack,1480,1297
+412,Florida,25/05/2023,power rack,1375,591
+413,New Jersey,21/04/2024,airbike,1492,623
+414,Missouri,23/03/2024,squat rack,1180,559
+415,California,13/08/2022,treadmill,1294,761
+416,Arizona,27/04/2020,squat rack,1257,530
+417,Missouri,08/02/2019,rowing machine,535,532
+418,New Jersey,02/03/2023,exercise bike,842,1406
+419,Minnesota,28/03/2023,treadmill,598,808
+420,California,17/01/2024,power rack,584,1287
+421,Texas,02/03/2021,stepper,724,1158
+422,Kansas,10/04/2023,stepper,671,1170
+423,Florida,28/06/2022,treadmill,594,1207
+424,Texas,23/05/2021,elliptical,1458,1199
+425,Illinois,13/10/2019,rowing machine,1289,673
+426,Georgia,18/10/2022,treadmill,648,1464
+427,California,19/11/2020,rowing machine,632,579
+428,District of Columbia,09/05/2019,elliptical,1313,982
+429,Florida,05/10/2021,airbike,1022,634
+430,Florida,02/05/2021,exercise bike,1327,1224
+431,Texas,30/06/2020,power rack,1419,890
+432,Texas,16/06/2022,treadmill,1436,1246
+433,Alabama,08/01/2020,treadmill,1490,1435
+434,Tennessee,27/03/2023,squat rack,889,782
+435,District of Columbia,24/03/2022,rowing machine,,1412
+436,District of Columbia,24/03/2022,rowing machine,809,1412
+437,New Jersey,02/04/2019,squat rack,1418,1344
+438,New York,11/09/2023,elliptical,827,1462
+439,New Jersey,18/09/2019,exercise bike,1268,1069
+440,Montana,22/07/2021,treadmill,733,596
+441,Oklahoma,16/05/2024,treadmill,1303,780
+442,New York,31/05/2022,rowing machine,1065,1211
+443,District of Columbia,24/05/2023,stepper,962,1231
+444,Ohio,02/04/2020,airbike,1322,1267
+445,California,01/10/2022,squat rack,577,671
+446,North Carolina,20/06/2022,exercise bike,547,863
+447,Florida,01/04/2021,exercise bike,1470,1335
+448,New York,06/10/2019,airbike,923,1003
+449,Louisiana,17/07/2022,airbike,1232,589
+450,Florida,10/03/2021,airbike,507,1372
+451,Missouri,29/10/2020,squat rack,1050,914
+452,Washington,05/08/2020,power rack,1127,1384
+453,New Jersey,05/05/2019,elliptical,1036,1151
+454,California,22/08/2022,stepper,990,1264
+455,California,07/12/2020,rowing machine,797,1499
+456,Connecticut,25/05/2021,squat rack,1210,1052
+457,Michigan,31/03/2020,stepper,891,1002
+458,California,07/01/2024,power rack,602,819
+459,Virginia,18/03/2022,power rack,935,1175
+460,Maryland,04/05/2024,stepper,1130,900
+461,California,20/10/2022,stepper,1347,1111
+462,California,08/04/2020,elliptical,1366,1109
+463,New Mexico,10/10/2019,exercise bike,865,1172
+464,California,22/02/2020,treadmill,845,650
+465,New York,25/05/2023,squat rack,1390,930
+466,Connecticut,29/01/2020,squat rack,973,903
+467,Maryland,29/07/2022,elliptical,1333,1430
+468,District of Columbia,01/03/2024,power rack,1276,1476
+469,California,08/06/2021,elliptical,764,649
+470,South Carolina,27/01/2024,airbike,1323,852
+471,Ohio,02/07/2020,squat rack,1387,588
+472,New York,06/08/2021,rowing machine,1183,651
+473,Louisiana,06/09/2022,power rack,704,1214
+474,Arkansas,14/04/2020,squat rack,500,1178
+475,Virginia,16/01/2020,exercise bike,716,918
+476,Texas,12/02/2024,airbike,1422,1298
+477,Texas,22/01/2023,airbike,1412,1487
+478,Massachusetts,20/02/2019,airbike,962,529
+479,District of Columbia,17/05/2022,stepper,711,871
+480,North Dakota,27/11/2020,treadmill,1207,1007
+481,New Jersey,02/03/2020,treadmill,696,667
+482,Florida,01/05/2020,treadmill,590,844
+483,Ohio,22/02/2020,airbike,945,662
+484,California,20/04/2019,elliptical,1212,1174
+485,Minnesota,08/03/2021,exercise bike,1213,1407
+486,Ohio,25/09/2023,squat rack,577,1141
+487,California,18/11/2021,exercise bike,794,826
+488,Ohio,16/12/2022,elliptical,975,676
+489,New Jersey,25/09/2021,stepper,1309,548
+490,Texas,12/11/2020,squat rack,528,739
+491,California,06/08/2022,treadmill,770,1316
+492,Texas,17/03/2020,treadmill,802,788
+493,Iowa,12/05/2021,exercise bike,544,1297
+494,Georgia,19/02/2023,stepper,1302,671
+495,Ohio,31/01/2019,stepper,596,1005
+496,Florida,15/05/2021,squat rack,576,636
+497,Texas,21/11/2022,elliptical,1230,751
+498,Florida,11/12/2019,airbike,1493,785
+499,New York,18/11/2021,elliptical,1381,1243
+500,Iowa,09/09/2019,stepper,1443,1341
+501,California,06/01/2021,rowing machine,843,545
+502,Indiana,29/05/2019,power rack,515,1071
+503,Missouri,07/06/2021,stepper,1178,875
+504,Florida,24/10/2023,elliptical,761,1161
+505,Colorado,10/03/2020,power rack,836,512
+506,Washington,13/01/2022,rowing machine,1143,681
+507,Florida,19/01/2019,stepper,1038,678
+508,Connecticut,12/10/2023,airbike,655,1271
+509,Maryland,30/08/2023,treadmill,984,515
+510,South Carolina,22/11/2023,airbike,693,596
+511,Virginia,31/05/2023,airbike,970,1074
+512,West Virginia,24/04/2019,stepper,1379,949
+513,Massachusetts,18/10/2022,stepper,941,624
+514,New Hampshire,10/05/2023,stepper,1331,1260
+515,Washington,19/04/2024,elliptical,1301,967
+516,Arizona,25/02/2019,squat rack,982,654
+517,Texas,07/07/2022,airbike,764,577
+518,Michigan,03/06/2019,exercise bike,1400,1107
+519,California,08/02/2020,power rack,1453,570
+520,Florida,28/01/2020,squat rack,832,543
+521,Idaho,04/08/2021,airbike,595,883
+522,Florida,07/11/2022,airbike,766,750
+523,New Jersey,27/02/2020,airbike,561,1025
+524,New Mexico,12/04/2020,rowing machine,1200,538
+525,Pennsylvania,30/01/2019,elliptical,770,753
+526,Ohio,05/01/2019,treadmill,1059,1268
+527,Virginia,03/12/2023,elliptical,776,660
+528,North Carolina,25/02/2023,squat rack,941,1030
+529,Texas,17/06/2021,rowing machine,990,625
+530,Nevada,27/12/2021,power rack,1322,1045
+531,Georgia,02/02/2024,stepper,924,892
+532,Florida,16/05/2023,power rack,671,928
+533,Florida,13/07/2021,stepper,847,1019
+534,Pennsylvania,26/05/2020,elliptical,1359,701
+535,Texas,07/12/2023,squat rack,597,1175
+536,Kansas,25/10/2021,airbike,780,965
+537,Wisconsin,26/01/2019,rowing machine,1385,844
+538,Minnesota,18/07/2019,treadmill,1043,1222
+539,Florida,05/08/2022,elliptical,1386,802
+540,Ohio,05/01/2020,exercise bike,534,793
+541,Virginia,06/06/2023,exercise bike,856,1256
+542,Texas,27/10/2019,rowing machine,1208,1081
+543,Texas,16/10/2023,exercise bike,917,854
+544,Arizona,18/01/2020,power rack,1189,662
+545,Alabama,01/07/2019,airbike,1396,1295
+546,Iowa,20/06/2022,squat rack,908,1022
+547,Missouri,21/04/2024,power rack,760,1054
+548,North Carolina,15/03/2024,elliptical,816,734
+549,California,15/05/2023,stepper,1445,632
+550,Kentucky,30/01/2019,rowing machine,1377,1485
+551,North Dakota,07/04/2021,airbike,852,783
+552,Georgia,27/09/2022,stepper,1246,1484
+553,South Carolina,10/03/2024,squat rack,1143,988
+554,California,15/02/2020,stepper,891,1379
+555,Indiana,21/12/2023,power rack,504,1236
+556,Texas,20/04/2022,exercise bike,813,1117
+557,California,26/12/2023,exercise bike,1028,1043
+558,New York,12/04/2024,power rack,1168,1196
+559,Colorado,13/06/2019,elliptical,668,1368
+560,Colorado,28/06/2020,exercise bike,1228,1165
+561,Kentucky,23/02/2019,elliptical,1060,1116
+562,Florida,24/07/2021,exercise bike,1181,1353
+563,District of Columbia,26/09/2019,exercise bike,1289,1400
+564,Florida,13/02/2019,airbike,950,1252
+565,Florida,09/05/2021,stepper,928,1458
+566,Utah,21/03/2020,stepper,1365,1369
+567,Florida,08/10/2022,exercise bike,1146,1387
+568,Louisiana,26/01/2020,power rack,870,1348
+569,North Carolina,21/03/2019,rowing machine,646,1162
+570,Virginia,26/05/2024,elliptical,1139,966
+571,Alabama,25/03/2023,treadmill,1454,555
+572,Texas,09/10/2019,elliptical,871,993
+573,Iowa,11/03/2019,exercise bike,990,1114
+574,Minnesota,18/07/2022,stepper,585,1232
+575,Louisiana,12/02/2019,power rack,692,1100
+576,Colorado,02/06/2022,treadmill,1409,1208
+577,Florida,16/10/2019,rowing machine,1479,513
+578,Florida,07/03/2022,airbike,918,1494
+579,Louisiana,04/03/2020,power rack,1413,1203
+580,Florida,05/12/2021,airbike,880,724
+581,District of Columbia,24/10/2023,stepper,569,947
+582,Florida,25/12/2019,elliptical,1254,734
+583,North Carolina,13/06/2019,airbike,721,1106
+584,Missouri,09/04/2020,power rack,576,890
+585,Florida,07/12/2020,exercise bike,671,1087
+586,California,07/11/2023,squat rack,594,620
+587,Wisconsin,04/05/2022,power rack,725,750
+588,New York,27/07/2023,stepper,1206,579
+589,California,11/09/2022,treadmill,1142,1100
+590,Washington,03/09/2023,power rack,626,780
+591,Colorado,06/12/2021,airbike,815,741
+592,New York,22/02/2023,stepper,1116,831
+593,Pennsylvania,12/03/2021,squat rack,1080,741
+594,Arizona,29/10/2021,exercise bike,1452,721
+595,Utah,20/01/2019,exercise bike,1307,1290
+596,California,16/02/2020,stepper,1326,771
+597,Ohio,10/05/2020,treadmill,1286,1483
+598,California,17/12/2021,rowing machine,526,993
+599,Texas,23/11/2023,airbike,966,664
+600,Georgia,19/12/2023,treadmill,1048,1340
+601,Texas,19/11/2021,stepper,1223,1369
+602,Florida,25/11/2022,exercise bike,681,594
+603,Texas,02/04/2021,airbike,1463,1239
+604,Texas,28/05/2021,exercise bike,1158,666
+605,New York,03/04/2021,airbike,557,1407
+606,Utah,24/05/2024,rowing machine,858,546
+607,Florida,18/07/2023,rowing machine,874,1179
+608,Ohio,26/09/2020,squat rack,575,755
+609,Ohio,13/10/2019,power rack,1410,712
+610,Texas,20/10/2021,stepper,522,607
+611,New York,13/09/2022,squat rack,960,605
+612,California,14/08/2022,airbike,683,1110
+613,Mississippi,24/05/2020,power rack,968,906
+614,Virginia,09/08/2020,rowing machine,526,1191
+615,Georgia,30/12/2020,airbike,588,762
+616,West Virginia,07/04/2023,stepper,608,895
+617,North Carolina,18/11/2023,treadmill,696,1260
+618,Missouri,08/04/2019,treadmill,911,1278
+619,Nevada,11/06/2023,stepper,736,1327
+620,Florida,27/03/2022,rowing machine,1079,1163
+621,Iowa,15/05/2020,elliptical,1122,907
+622,Texas,26/01/2024,elliptical,534,703
+623,California,19/02/2019,power rack,1279,1361
+624,Texas,24/03/2020,airbike,946,625
+625,District of Columbia,27/03/2024,airbike,795,1076
+626,North Carolina,12/03/2019,squat rack,777,664
+627,Arizona,02/12/2022,power rack,841,1293
+628,Florida,08/07/2021,elliptical,1306,1326
+629,Connecticut,03/01/2020,power rack,1491,675
+630,California,03/09/2023,squat rack,1181,1292
+631,California,04/07/2023,airbike,1243,879
+632,Oklahoma,02/09/2022,power rack,1393,1366
+633,Florida,09/05/2022,squat rack,1138,702
+634,Washington,03/06/2020,power rack,1493,600
+635,Maryland,25/11/2022,stepper,1402,612
+636,Texas,20/04/2021,airbike,892,962
+637,Texas,28/11/2022,stepper,1478,1116
+638,West Virginia,27/01/2021,stepper,603,852
+639,Massachusetts,11/07/2023,power rack,919,1036
+640,Florida,11/12/2023,exercise bike,783,1408
+641,Louisiana,22/04/2020,power rack,645,709
+642,Tennessee,16/03/2021,exercise bike,1413,1196
+643,Georgia,22/11/2022,exercise bike,633,526
+644,Virginia,08/11/2019,squat rack,1418,795
+645,Florida,21/08/2023,treadmill,1444,1221
+646,Delaware,08/06/2019,elliptical,1059,924
+647,Minnesota,26/11/2019,stepper,521,923
+648,Michigan,28/01/2024,exercise bike,1264,544
+649,Louisiana,02/06/2021,squat rack,881,800
+650,Florida,02/08/2019,exercise bike,720,733
+651,Louisiana,29/01/2022,treadmill,846,559
+652,Missouri,15/06/2021,treadmill,1382,1496
+653,Kansas,09/08/2019,stepper,976,1350
+654,California,11/12/2021,exercise bike,767,1129
+655,Missouri,28/12/2019,rowing machine,1163,535
+656,Maryland,02/02/2021,stepper,1270,633
+657,California,11/12/2021,rowing machine,1023,709
+658,Connecticut,24/08/2023,airbike,1342,1320
+659,Pennsylvania,29/11/2023,exercise bike,512,734
+660,Connecticut,15/03/2022,elliptical,759,958
+661,New Mexico,25/11/2021,airbike,1420,796
+662,Virginia,10/10/2019,rowing machine,1337,514
+663,Texas,04/08/2020,airbike,1458,1326
+664,Texas,25/04/2022,rowing machine,506,1421
+665,Arizona,18/09/2019,airbike,932,557
+666,California,22/09/2021,elliptical,1420,698
+667,Florida,23/12/2021,airbike,1462,1342
+668,Georgia,26/08/2020,elliptical,1453,1383
+669,Montana,15/12/2023,exercise bike,1007,681
+670,California,17/03/2021,squat rack,717,964
+671,Texas,10/06/2023,squat rack,1290,797
+672,Tennessee,08/09/2022,rowing machine,1486,594
+673,California,04/01/2022,rowing machine,1383,1046
+674,Kentucky,30/03/2023,treadmill,1244,1371
+675,Minnesota,18/05/2022,elliptical,1169,982
+676,Iowa,24/03/2024,rowing machine,612,1393
+677,California,19/08/2019,exercise bike,1458,779
+678,New York,25/09/2019,squat rack,1301,1420
+679,Delaware,20/06/2020,exercise bike,856,1056
+680,Mississippi,17/06/2021,treadmill,789,1365
+681,Ohio,26/01/2020,exercise bike,607,699
+682,Texas,20/09/2022,power rack,1221,1089
+683,Texas,05/07/2021,squat rack,1149,1330
+684,New York,20/06/2022,stepper,1348,1154
+685,Alabama,22/07/2022,stepper,666,812
+686,Hawaii,17/10/2019,stepper,900,542
+687,Minnesota,30/07/2023,rowing machine,514,1427
+688,Virginia,03/10/2019,squat rack,822,1327
+689,Georgia,29/05/2023,rowing machine,1329,1496
+690,Missouri,04/02/2019,rowing machine,1221,649
+691,California,23/02/2022,power rack,568,667
+692,New York,13/08/2023,airbike,1082,872
+693,Maryland,05/03/2023,rowing machine,551,546
+694,Louisiana,28/11/2019,treadmill,1076,972
+695,Indiana,17/08/2019,exercise bike,1011,616
+696,Florida,22/08/2019,elliptical,1408,1440
+697,Pennsylvania,29/04/2020,treadmill,1390,1168
+698,Kentucky,25/05/2021,squat rack,753,1005
+699,Florida,09/05/2019,rowing machine,877,736
+700,Florida,07/02/2019,squat rack,1389,1471
+701,Texas,08/09/2023,power rack,686,1373
+702,Arizona,18/04/2020,stepper,979,1044
+703,Kansas,03/05/2021,rowing machine,1220,1039
+704,Texas,01/10/2022,squat rack,669,944
+705,Ohio,10/01/2023,stepper,619,1217
+706,Nevada,19/06/2022,treadmill,1125,1475
+707,Ohio,11/09/2023,treadmill,970,702
+708,Ohio,15/01/2023,squat rack,905,1241
+709,Georgia,05/10/2019,airbike,1078,671
+710,Florida,03/04/2021,airbike,538,998
+711,Texas,15/05/2021,stepper,851,1194
+712,Nevada,07/08/2019,elliptical,1022,875
+713,Florida,10/05/2022,rowing machine,,960
+714,Tennessee,17/04/2024,stepper,1020,952
+715,Virginia,15/04/2024,squat rack,944,703
+716,Florida,21/12/2019,stepper,1005,1305
+717,California,29/04/2021,squat rack,1147,907
+718,Tennessee,27/06/2019,elliptical,1084,1192
+719,Pennsylvania,19/01/2022,treadmill,918,1188
+720,Ohio,28/02/2019,squat rack,841,1032
+721,California,24/07/2020,airbike,833,1341
+722,Idaho,22/04/2024,treadmill,968,1285
+723,Nevada,04/08/2021,rowing machine,1256,1315
+724,California,26/06/2022,stepper,1424,1254
+725,New Jersey,28/10/2020,rowing machine,1232,1193
+726,Iowa,13/06/2021,power rack,541,910
+727,Texas,19/12/2019,squat rack,1445,872
+728,North Carolina,02/08/2023,power rack,1255,816
+729,California,12/01/2022,exercise bike,591,738
+730,Oklahoma,10/03/2023,rowing machine,1282,1102
+731,District of Columbia,07/07/2019,squat rack,1470,943
+732,South Carolina,18/05/2023,stepper,661,745
+733,California,25/04/2019,rowing machine,1311,1382
+734,Delaware,11/03/2022,squat rack,996,1361
+735,Wisconsin,30/03/2024,stepper,1412,1142
+736,Missouri,12/05/2021,exercise bike,855,610
+737,Texas,19/01/2024,elliptical,1137,1169
+738,Georgia,25/07/2020,stepper,1000,1061
+739,District of Columbia,12/01/2020,exercise bike,556,791
+740,Georgia,07/08/2020,elliptical,1423,1201
+741,Alabama,07/10/2021,treadmill,625,1447
+742,Texas,09/10/2020,elliptical,649,651
+743,Ohio,11/12/2020,power rack,889,1450
+744,Pennsylvania,29/11/2023,exercise bike,,
+745,Alabama,07/10/2021,treadmill,625,1447
+746,Louisiana,30/09/2023,stepper,599,1300
+747,Arizona,22/10/2020,rowing machine,749,1409
+748,District of Columbia,04/06/2023,stepper,1127,841
+749,Florida,16/06/2021,airbike,688,697
+750,Indiana,07/03/2024,airbike,871,976
+751,Ohio,22/12/2022,treadmill,1245,888
+752,Washington,29/01/2020,treadmill,1082,542
+753,California,02/04/2022,airbike,783,591
+754,Michigan,26/01/2020,rowing machine,957,500
+755,Texas,28/06/2021,power rack,600,1226
+756,Alabama,07/10/2021,treadmill,625,1447
+757,Mississippi,17/06/2021,treadmill,789,1365

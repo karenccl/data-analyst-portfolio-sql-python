@@ -1,0 +1,19 @@
+Product_ID,Product_Name,Category,Unit_Price
+P001,Wireless Headphones,Electronics,89.99
+P002,Bluetooth Speaker,Electronics,49.99
+P003,USB-C Cable,Electronics,12.99
+P004,Phone Stand,Electronics,19.99
+P005,Laptop Sleeve,Accessories,24.99
+P006,Travel Mug,Accessories,18.5
+P007,Notebook Set,Office,14.99
+P008,Desk Organizer,Office,32.99
+P009,Mechanical Keyboard,Electronics,129.99
+P010,Mouse Pad,Accessories,9.99
+P011,Water Bottle,Accessories,22.99
+P012,Yoga Mat,Fitness,39.99
+P013,Resistance Bands,Fitness,15.99
+P014,Coffee Maker,Home,79.99
+P015,Kitchen Scale,Home,28.99
+P016,Backpack,Accessories,54.99
+P017,Sunglasses,Accessories,34.99
+P018,Phone Case,Electronics,16.99

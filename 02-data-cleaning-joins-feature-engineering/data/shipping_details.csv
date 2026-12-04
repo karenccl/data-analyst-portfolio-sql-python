@@ -1,0 +1,128 @@
+Order_ID,Shipping_Region,Shipping_Status,Delivery_Days
+ORD10148,West Hub,Delivered,2
+ORD10068,North Hub,Delivered,7
+ORD10007,South Hub,Delivered,7
+ORD10038,West Hub,Delivered,2
+ORD10003,West Hub,Delivered,6
+ORD10016,North Hub,Delivered,8
+ORD10025,South Hub,Delivered,6
+ORD10022,South Hub,Delivered,7
+ORD10116,West Hub,Delivered,8
+ORD10069,West Hub,Delivered,5
+ORD10127,North Hub,Pending,
+ORD10033,Central Hub,Delivered,7
+ORD10137,East Hub,Pending,
+ORD10062,Central Hub,Delivered,4
+ORD10110,South Hub,Delivered,2
+ORD10030,Central Hub,Delivered,3
+ORD10032,North Hub,In Transit,4
+ORD10134,South Hub,Delivered,8
+ORD10037,East Hub,Delivered,3
+ORD10084,North Hub,Delivered,2
+ORD10119,North Hub,Delivered,4
+ORD10029,North Hub,Pending,
+ORD10130,South Hub,In Transit,6
+ORD10142,Central Hub,Delivered,6
+ORD10081,West Hub,In Transit,5
+ORD10034,East Hub,Delivered,8
+ORD10001,South Hub,Delivered,7
+ORD10113,West Hub,Delivered,6
+ORD10091,West Hub,In Transit,10
+ORD10009,North Hub,Delivered,4
+ORD10108,East Hub,Delivered,4
+ORD10078,Central Hub,In Transit,4
+ORD10132,South Hub,Pending,
+ORD10104,Central Hub,Pending,
+ORD10109,South Hub,Pending,
+ORD10085,South Hub,Pending,
+ORD10021,West Hub,Delivered,8
+ORD10077,South Hub,Delivered,3
+ORD10074,South Hub,Delivered,4
+ORD10100,Central Hub,Pending,
+ORD10076,North Hub,Delivered,8
+ORD10118,South Hub,Pending,
+ORD10080,East Hub,Delivered,8
+ORD10017,East Hub,Delivered,7
+ORD10099,South Hub,Pending,
+ORD10147,West Hub,Delivered,8
+ORD10072,North Hub,In Transit,6
+ORD10064,Central Hub,Pending,
+ORD10150,West Hub,Delivered,7
+ORD10060,East Hub,Pending,
+ORD10141,South Hub,Delivered,6
+ORD10106,North Hub,In Transit,4
+ORD10133,North Hub,Pending,
+ORD10015,South Hub,In Transit,6
+ORD10040,West Hub,Delivered,4
+ORD10010,Central Hub,Delivered,4
+ORD10093,West Hub,Pending,
+ORD10138,South Hub,Pending,
+ORD10063,North Hub,Delivered,5
+ORD10098,East Hub,In Transit,6
+ORD10070,South Hub,Delivered,4
+ORD10103,East Hub,Delivered,2
+ORD10043,North Hub,Delivered,2
+ORD10073,South Hub,Pending,
+ORD10048,North Hub,Delivered,5
+ORD10101,North Hub,Delivered,7
+ORD10027,West Hub,Delivered,2
+ORD10067,Central Hub,Delivered,4
+ORD10114,Central Hub,In Transit,4
+ORD10095,South Hub,Pending,
+ORD10131,South Hub,Delivered,3
+ORD10102,East Hub,Delivered,4
+ORD10024,South Hub,Delivered,2
+ORD10050,West Hub,Delivered,3
+ORD10117,South Hub,Delivered,4
+ORD10090,Central Hub,Delivered,6
+ORD10039,West Hub,Delivered,7
+ORD10079,East Hub,Delivered,6
+ORD10036,South Hub,Pending,
+ORD10145,East Hub,Pending,
+ORD10041,West Hub,Delivered,5
+ORD10049,West Hub,Pending,
+ORD10013,East Hub,Pending,
+ORD10002,Central Hub,Pending,
+ORD10092,East Hub,Delivered,4
+ORD10012,West Hub,Delivered,8
+ORD10112,South Hub,Delivered,7
+ORD10144,West Hub,Delivered,2
+ORD10055,East Hub,Pending,
+ORD10019,West Hub,In Transit,6
+ORD10111,East Hub,Delivered,3
+ORD10146,Central Hub,In Transit,6
+ORD10107,North Hub,In Transit,3
+ORD10075,North Hub,In Transit,5
+ORD10046,Central Hub,Pending,
+ORD10066,West Hub,Delivered,7
+ORD10045,East Hub,In Transit,3
+ORD10128,North Hub,In Transit,8
+ORD10059,East Hub,In Transit,7
+ORD10053,East Hub,In Transit,9
+ORD10115,Central Hub,Delivered,7
+ORD10047,East Hub,Delivered,5
+ORD10149,North Hub,Delivered,6
+ORD10105,East Hub,Delivered,6
+ORD10028,West Hub,Delivered,2
+ORD10129,Central Hub,Pending,
+ORD10035,South Hub,Delivered,2
+ORD10042,South Hub,Delivered,5
+ORD10058,East Hub,Delivered,7
+ORD10056,South Hub,Delivered,2
+ORD10089,North Hub,Delivered,3
+ORD10143,East Hub,In Transit,7
+ORD10008,Central Hub,Delivered,6
+ORD10083,North Hub,Delivered,6
+ORD10096,Central Hub,Pending,
+ORD10123,South Hub,Delivered,6
+ORD10044,South Hub,Delivered,8
+ORD10052,East Hub,Delivered,7
+ORD10126,West Hub,Delivered,5
+ORD10061,West Hub,Delivered,4
+ORD10088,South Hub,Delivered,5
+ORD10057,East Hub,Pending,
+ORD10135,South Hub,Pending,
+ORD10097,North Hub,Pending,
+ORD10020,West Hub,Delivered,2
+ORD10006,East Hub,Delivered,2
+ORD10094,South Hub,Delivered,7
